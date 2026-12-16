@@ -111,7 +111,7 @@ class GastoViewSet(viewsets.ModelViewSet):
         instance.delete()
 
 def construir_resumen_cultivo(params):
-    cultivo_id = params.get("cultivo")
+    cultivo_id = params.get("cultivos")
     estado = params.get("estado")
     fecha_inicio = params.get("fecha_inicio")
     fecha_fin = params.get("fecha_fin")
