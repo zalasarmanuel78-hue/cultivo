@@ -3,7 +3,7 @@ from django.db import models
 
 class Cultivos(models.Model):
     id_cultivos = models.AutoField(primary_key=True)
-    usuarios = models.ForeignKey('Usuarios', models.DO_NOTHING)
+    usuario = models.ForeignKey('Usuarios', models.DO_NOTHING)
     nombre_tipo = models.CharField(max_length=100)
     ubicacion_torre = models.CharField(max_length=100)
     fecha_siembra = models.DateField()
