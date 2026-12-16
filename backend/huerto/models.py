@@ -20,7 +20,7 @@ class RegistrosRiego(models.Model):
     cultivos = models.ForeignKey(Cultivos, models.DO_NOTHING)
     fecha_hora = models.DateTimeField()
     litros_agua = models.DecimalField(max_digits=6, decimal_places=3)
-    observaciones = models.TextField(blank=True, null=True)
+    obsservaciones = models.TextField(blank=True, null=True)
 
     class Meta:
         managed = False
