@@ -7,7 +7,7 @@ class Cultivos(models.Model):
     nombre_tipo = models.CharField(max_length=100)
     ubicacion_torre = models.CharField(max_length=100)
     fecha_siembra = models.DateField()
-    fecha_estimada_cosecha = models.DateField(blank=True, null=True)
+    fecha_estimado_cosecha = models.DateField(blank=True, null=True)
     estado = models.CharField(max_length=30, blank=True, null=True)
 
     class Meta:
