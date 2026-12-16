@@ -111,7 +111,7 @@ class GastoViewSet(viewsets.ModelViewSet):
         instance.delete()
 
 def construir_resumen_cultivo(params):
-    cultivo_id = params.get("cultivos")
+    cultivo_id = params.get("cultivo")
     estado = params.get("estado")
     fecha_inicio = params.get("fecha_inicio")
     fecha_fin = params.get("fecha_fin")
@@ -130,7 +130,7 @@ def construir_resumen_cultivo(params):
         "produccion_kg": Decimal("0.00"),
     }
     for c in cultivo_qs:
-        riegos_qs = RegistrosRiego.objects.filter(cultivo=c)
+        riegos_qs = RegistrosRiego.objects.filter(cultivos=c)
         gastos_qs = Gasto.objects.filter(cultivo=c)
         cosechas_qs = Cosechas.objects.filter(cultivo=c)
 
