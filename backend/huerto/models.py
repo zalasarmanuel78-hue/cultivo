@@ -17,7 +17,7 @@ class Cultivos(models.Model):
 
 class RegistrosRiego(models.Model):
     id_riego = models.AutoField(primary_key=True)
-    cultivo = models.ForeignKey(Cultivos, models.DO_NOTHING)
+    cultivos = models.ForeignKey(Cultivos, models.DO_NOTHING)
     fecha_hora = models.DateTimeField()
     litros_agua = models.DecimalField(max_digits=6, decimal_places=3)
     observaciones = models.TextField(blank=True, null=True)
